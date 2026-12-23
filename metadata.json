@@ -1,0 +1,6 @@
+{
+  "name": "VASTRA",
+  "description": "Contemporary Indian editorial fashion house with interactive 3D garment viewing, wardrobe matching, occasion styling, deadline filtering, and cost-per-wear insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

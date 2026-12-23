@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "women",
+    "nameKey": "cat.women",
+    "label": "Women",
+    "tagline": "Fluid handloom silhouettes and tailored studio staples.",
+    "editorialImage": "/src/assets/images/vastra_women_editorial_1798035380637.jpg",
+    "subcategories": ["Kurta Sets", "Dresses", "Blazers", "Trousers", "Shirts"]
+  },
+  {
+    "slug": "men",
+    "nameKey": "cat.men",
+    "label": "Men",
+    "tagline": "Architectural bandhgalas, relaxed linens, and crisp shirting.",
+    "editorialImage": "/src/assets/images/vastra_men_editorial_1798035381058.jpg",
+    "subcategories": ["Bandhgalas", "Kurtas", "Shirts", "Trousers", "Jackets"]
+  },
+  {
+    "slug": "ethnic",
+    "nameKey": "cat.ethnic",
+    "label": "Ethnic",
+    "tagline": "Woven Banarasi silks, chanderi drapes, and festive heirlooms.",
+    "editorialImage": "/src/assets/images/vastra_ethnic_editorial_1798035381066.jpg",
+    "subcategories": ["Sarees", "Kurta Sets", "Festive Jackets", "Dupattas & Stoles"]
+  },
+  {
+    "slug": "western",
+    "nameKey": "cat.western",
+    "label": "Western",
+    "tagline": "Structured wool blazers, pleated separates, and modern dresses.",
+    "editorialImage": "/src/assets/images/vastra_western_editorial_1798035381410.jpg",
+    "subcategories": ["Blazers", "Dresses", "Shirts", "Trousers"]
+  },
+  {
+    "slug": "footwear",
+    "nameKey": "cat.footwear",
+    "label": "Footwear",
+    "tagline": "Hand-stitched leather loafers, mojaris, and everyday mules.",
+    "editorialImage": "/src/assets/images/vastra_accessories_editorial_1798035380421.jpg",
+    "subcategories": ["Loafers", "Mojaris", "Mules", "Boots"]
+  },
+  {
+    "slug": "accessories",
+    "nameKey": "cat.accessories",
+    "label": "Accessories",
+    "tagline": "Structured leather totes, silk scarves, and brushed brass jewelry.",
+    "editorialImage": "/src/assets/images/vastra_accessories_editorial_1798035380421.jpg",
+    "subcategories": ["Bags", "Scarves", "Jewelry"]
+  }
+]

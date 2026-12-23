@@ -1,0 +1,25 @@
+[
+  {
+    "code": "VASTRA10",
+    "description": "10% off on orders above ₹2,000",
+    "discountType": "percent",
+    "value": 10,
+    "minOrderInr": 2000,
+    "maxDiscountInr": 2500
+  },
+  {
+    "code": "FESTIVE500",
+    "description": "Flat ₹500 off on festive orders above ₹4,500",
+    "discountType": "flat",
+    "value": 500,
+    "minOrderInr": 4500
+  },
+  {
+    "code": "FIRSTLOOK",
+    "description": "15% off for new members (max ₹1,800)",
+    "discountType": "percent",
+    "value": 15,
+    "minOrderInr": 1500,
+    "maxDiscountInr": 1800
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "you",
+    "name": "You",
+    "role": "Host",
+    "garmentType": "kurta",
+    "defaultColorName": "Sindoor Crimson",
+    "defaultColorHex": "#A62639",
+    "note": "Leading the evening palette with deep woven crimson."
+  },
+  {
+    "id": "ananya",
+    "name": "Ananya",
+    "role": "Sister",
+    "garmentType": "saree",
+    "defaultColorName": "Ivory",
+    "defaultColorHex": "#EAE4D7",
+    "note": "Keeping it serene in raw Banarasi ivory and gold selvedge."
+  },
+  {
+    "id": "kabir",
+    "name": "Kabir",
+    "role": "Friend",
+    "garmentType": "jacket",
+    "defaultColorName": "Charcoal",
+    "defaultColorHex": "#2C2B29",
+    "note": "Structured linen bandhgala to anchor the group photos."
+  },
+  {
+    "id": "meera",
+    "name": "Meera",
+    "role": "Friend",
+    "garmentType": "dress",
+    "defaultColorName": "Forest Sage",
+    "defaultColorHex": "#3D5A4C",
+    "note": "Thinking muted sage silk for contrast against ivory."
+  },
+  {
+    "id": "rohan",
+    "name": "Rohan",
+    "role": "Cousin",
+    "garmentType": "shirt",
+    "defaultColorName": "Indigo",
+    "defaultColorHex": "#283D5B",
+    "note": "Natural indigo handloom kurta shirt with cream trousers."
+  }
+]
